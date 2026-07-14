@@ -1,0 +1,25 @@
+{
+  "final_train_loss": 0.3133848235011101,
+  "final_train_accuracy": 0.855,
+  "final_val_loss": 0.2032952153682709,
+  "final_val_accuracy": 0.925,
+  "best_val_accuracy": 0.925,
+  "history": {
+    "train_loss": [
+      0.46110095620155334,
+      0.3133848235011101
+    ],
+    "train_acc": [
+      0.8025,
+      0.855
+    ],
+    "val_loss": [
+      0.20687360405921937,
+      0.2032952153682709
+    ],
+    "val_acc": [
+      0.915,
+      0.925
+    ]
+  }
+}
